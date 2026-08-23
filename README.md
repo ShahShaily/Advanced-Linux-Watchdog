@@ -1,6 +1,6 @@
 # Advanced Embedded Linux Watchdog Dashboard
 
-Embedded Linux Watchdog Dashboard tool developed for C-DAC Hackathon 2026 - Problem Statement 4 (Track 2: Trusted Computing and Embedded Security).
+Embedded Linux Watchdog Dashboard tool.
 
 This watchdog includes **AI-powered Isolation Forest anomaly detection**, **eBPF-based syscall monitoring**, **MemScope memory leak analytics**, **futex lock contention tracking**, **OpenTelemetry distributed traces**, **XDP zero-trust packet enforcement**, **post-quantum key exchanges (ML-KEM-768)**, and **EU AI Act compliance reporting with hash-chained JSONL logs**.
 
