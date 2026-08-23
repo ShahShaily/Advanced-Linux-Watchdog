@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+data/metrics.db
+data/audit_log.jsonl
+*.log
+.venv/
+env/
+venv/
+.idea/
+.vscode/
